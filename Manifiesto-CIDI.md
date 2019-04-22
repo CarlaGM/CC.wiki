@@ -1,1 +1,0 @@
-Con este wiki buscamos mantener el discurso de cambio a nuestra comunidad vivo.
