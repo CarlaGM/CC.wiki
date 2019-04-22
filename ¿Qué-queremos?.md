@@ -1,8 +1,9 @@
 * Queremos que la comunidad no confunda la exigencia de respeto con ser -dicho con connotación peyorativa- “una generación delicada, políticamente correcta y que todo le molesta”.
 
-* Exigimos respeto sin importar:
-* Las características que nos atañen, independientemente de la generación a la que pertenecemos.
-* La diversidad de pensamiento
+* **Exigimos respeto sin importar:**
+1. * Las características que nos atañen, independientemente de la generación a la que pertenecemos.
+1. * La diversidad de pensamiento
+
 
 * Erradicar la normalización de la violencia que se vive actualmente en la comunidad CIDI.
 * Que nadie tenga miedo a expresar su opinión por ser contraria a una parte de la comunidad CIDI.
