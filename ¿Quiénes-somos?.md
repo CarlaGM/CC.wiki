@@ -1,0 +1,1 @@
+Somos una comunidad que busca reciprocidad en el respeto entre todos sus integrantes que se encuentre abierta al diálogo entre estudiantes, administrativos y profesores, para generar un ambiente digno, seguro y saludable.
